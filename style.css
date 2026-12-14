@@ -1,0 +1,165 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #090510, #1b1030, #10091c);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 20px;
+}
+
+.quiz-container {
+    background: #1c1428;
+    width: 90%;
+    max-width: 600px;
+    padding: 40px 35px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #7b2cbf;
+    box-shadow: 0 0 35px rgba(123, 44, 191, 0.25);
+}
+
+h1 {
+    color: #c77dff;
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.tagline {
+    color: #b9a4d0;
+    font-size: 13px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+h2 {
+    color: #ffffff;
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+.welcome-text {
+    color: #c77dff;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.description {
+    color: #c8bdd6;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.quiz-info {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.info-box {
+    background: #281b3b;
+    border: 1px solid #663399;
+    border-radius: 12px;
+    padding: 18px 12px;
+    flex: 1;
+}
+
+.info-box h3 {
+    color: #c77dff;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.info-box p {
+    color: #ddd;
+    font-size: 12px;
+}
+
+.instruction {
+    color: #b9a4d0;
+    font-size: 13px;
+    margin: 20px 0;
+}
+
+button {
+    background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    margin: 10px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #9d4edd, #c77dff);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(157, 78, 221, 0.3);
+}
+
+#answer-buttons {
+    display: flex;
+    flex-direction: column;
+}
+
+#answer-buttons button {
+    width: 100%;
+    margin: 7px 0;
+}
+
+#next-btn,
+#restart-btn {
+    margin-top: 20px;
+}
+
+.hide {
+    display: none;
+}
+
+#score {
+    color: #e0c3ff;
+    font-size: 20px;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+#score strong {
+    color: #c77dff;
+}
+
+@media (max-width: 500px) {
+    .quiz-container {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .quiz-info {
+        gap: 8px;
+    }
+
+    .info-box {
+        padding: 14px 6px;
+    }
+}
